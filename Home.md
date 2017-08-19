@@ -6,7 +6,7 @@ Welcome to the MAMGED wiki!
 
 **Online Version**
 
-For online usage, the user doesn't need to install R and [Rstudio](https://www.rstudio.com/ "Rstudio") on their computer. The user can directly access the MAMGED tool for meta-analysis.
+For online usage, the users doesn't need to install [R](https://www.r-project.org/about.html "Introduction to R") and [Rstudio](https://www.rstudio.com/ "Rstudio") on their computer. The user can directly access the MAMGED tool for meta-analysis.
 
 **Offline Version**
 
