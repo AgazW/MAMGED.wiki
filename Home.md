@@ -6,7 +6,7 @@ Welcome to the MAMGED wiki!
 
 **Online Version**
 
-For online usage, the users don't need to install [R](https://www.r-project.org/about.html "Introduction to R") and [Rstudio](https://www.rstudio.com/ "Rstudio") on their computer. The user can directly access the MAMGED tool for meta-analysis. This version allows the user to submit data files and set all the required parameters for analysis. One the job is submitted, the user is provided with a jobid for future reference, that can be used later to download the result from the same link. The analysis takes some time to run and all the submited jobs are run at the back end. 
+For online usage, the users don't need to install [R](https://www.r-project.org/about.html "Introduction to R") and [Rstudio](https://www.rstudio.com/ "Rstudio") on their computer. The user can directly access the MAMGED tool for meta-analysis. This version allows the user to submit data files and set all the required parameters for analysis. Once the job is submitted, the user is provided with a jobid for future reference, that can be used later to download the result from the same link. The analysis takes some time to run online and all the submited jobs are run at the back end to allow other users to submit the jobs. The users are notified after there job is finished and results are sent through email. Due to large store requirements, the submited jobs and there results will be removed after 1 week. 
 
 **Offline Version**
 
