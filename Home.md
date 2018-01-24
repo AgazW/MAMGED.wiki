@@ -1,6 +1,5 @@
 Welcome to the MAMGED wiki!
 ==============================================================================================================================================================================================================================================
-**MAMGED (Meta-analysis for Microarray Gene Expression Data)**
 
 # MAMGED (Meta-analyis for Microarray Gene Expression Data)
 ## INTRODUCTION
